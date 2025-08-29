@@ -48,7 +48,7 @@ export default function Home() {
             Speed and Scale
           </h2>
           <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-            We're building a new model for recruitment. One that combines revenue sharing, 
+            We&apos;re building a new model for recruitment. One that combines revenue sharing, 
             a marketing engine, a competitive broker community, and an AI-driven learning platform. 
             This is recruitment rewritten for the modern era.
           </p>
